@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src data: blob:; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<title>발행 화면</title>
+<link rel="stylesheet" href="app.css">
+</head>
+<body>
+<main id="lock" hidden>
+  <form id="unlock">
+    <h1>발행 화면</h1>
+    <label for="pw">비밀번호</label>
+    <input id="pw" type="password" autocomplete="current-password" required>
+    <label class="check"><input id="keep" type="checkbox" checked> 이 기기에서 계속 열어 두기</label>
+    <button type="submit">열기</button>
+    <p id="lockmsg" role="alert"></p>
+  </form>
+</main>
+<div id="app" hidden>
+  <header>
+    <h1>발행 화면</h1>
+    <nav id="tabs" aria-label="프로젝트"></nav>
+    <span id="made"></span>
+    <button id="logout" class="quiet" type="button">잠그기</button>
+  </header>
+  <div class="cols">
+    <section id="list" aria-label="글 목록"></section>
+    <section id="post" aria-label="글" tabindex="-1"></section>
+  </div>
+</div>
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="app.js"></script>
+</body>
+</html>
